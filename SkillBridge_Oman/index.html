@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SkillBridge Oman</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <svg viewBox="0 0 40 40" width="42" height="42" aria-hidden="true">
+        <rect width="40" height="40" rx="11" fill="#fff"/>
+        <path d="M7 27 Q20 7 33 27 M7 27 H33 M14 27 V19 M20 27 V17 M26 27 V19" fill="none" stroke="#0b5d46" stroke-width="2.4" stroke-linecap="round"/>
+      </svg>
+      <div><h1>SkillBridge Oman</h1><p id="tagline"></p></div>
+    </div>
+    <div class="row">
+      <select id="studentSelect"></select>
+      <button id="langBtn"></button>
+    </div>
+  </header>
+  <nav id="tabs"></nav>
+  <div id="notice" role="status"></div>
+  <main id="main"></main>
+  <datalist id="skillList"></datalist>
+  <datalist id="sectorList"></datalist>
+  <datalist id="locationList"></datalist>
+  <footer>SkillBridge Oman · Oman Vision 2040 · رؤية عُمان 2040</footer>
+  <!-- الترتيب مهم: البيانات ثم الحسابات ثم الواجهة -->
+  <script src="data.js"></script>
+  <script src="logic.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
